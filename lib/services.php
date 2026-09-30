@@ -103,11 +103,14 @@ function vapi(string $method, string $path, ?array $body = null): array
 /* ---------- SMS (Twilio) ---------- */
 function sms_enabled(): bool
 {
-    return TWILIO_ACCOUNT_SID !== '' && TWILIO_AUTH_TOKEN !== '' && TWILIO_SMS_FROM !== '';
+    return DEMO_MODE || TWILIO_ACCOUNT_SID !== '' && TWILIO_AUTH_TOKEN !== '' && TWILIO_SMS_FROM !== '';
 }
 
 function send_sms(string $to, string $text): bool
 {
+    if (DEMO_MODE) {
+        return demo_log('SMS à ' . $to, $text);
+    }
     if (!sms_enabled() || $to === '') {
         return false;
     }
@@ -136,6 +139,9 @@ function send_mail(string $to, string $subject, string $text): bool
     if ($to === '') {
         return false;
     }
+    if (DEMO_MODE) {
+        return demo_log('EMAIL à ' . $to . ' : ' . $subject, $text);
+    }
     $headers = "Content-Type: text/plain; charset=UTF-8\r\n"
              . 'From: ' . BRAND . ' <' . MAIL_FROM . ">\r\n";
     $ok = @mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $text, $headers);
@@ -143,4 +149,28 @@ function send_mail(string $to, string $subject, string $text): bool
         error_log("Email non envoyé à $to : $subject");
     }
     return $ok;
+}
+
+/** Mode démo : les SMS et emails sont écrits dans demo-messages.txt au lieu d'être envoyés. */
+function demo_log(string $title, string $text): bool
+{
+    $line = '===== ' . date('d/m/Y H:i:s') . ' · ' . $title . " =====\n" . $text . "\n\n";
+    file_put_contents(__DIR__ . '/../demo-messages.txt', $line, FILE_APPEND | LOCK_EX);
+    return true;
+}
+
+/** Mode démo : les derniers messages « envoyés », pour les afficher dans l'admin. */
+function demo_messages(int $max = 10): array
+{
+    $file = __DIR__ . '/../demo-messages.txt';
+    if (!is_file($file)) {
+        return [];
+    }
+    $parts = preg_split('/^===== /m', (string) file_get_contents($file), -1, PREG_SPLIT_NO_EMPTY);
+    $out = [];
+    foreach (array_slice(array_reverse($parts), 0, $max) as $p) {
+        [$head, $body] = array_pad(explode("=====\n", $p, 2), 2, '');
+        $out[] = ['title' => trim($head), 'body' => trim($body)];
+    }
+    return $out;
 }

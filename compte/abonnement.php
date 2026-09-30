@@ -8,6 +8,10 @@ $live = subscription_is_live($sub);
 if (is_post()) {
     require_csrf();
     try {
+        if (($_POST['action'] ?? '') === 'portal' && $sub && DEMO_MODE) {
+            flash('error', 'Mode démo : le portail Stripe (carte, factures, résiliation) n\'est disponible qu\'avec de vraies clés Stripe.');
+            redirect('/compte/abonnement.php');
+        }
         if (($_POST['action'] ?? '') === 'portal' && $sub) {
             redirect(open_portal($user));
         }

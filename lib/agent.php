@@ -121,6 +121,11 @@ function business_missing(array $b): array
  */
 function activate_agent(array $b, string $aiNumber): void
 {
+    if (DEMO_MODE) {
+        q('UPDATE businesses SET vapi_assistant_id = ?, vapi_phone_number_id = ?, ai_number = ?, status = ? WHERE id = ?',
+            [$b['vapi_assistant_id'] ?: 'demo_asst_' . $b['id'], $b['vapi_phone_number_id'] ?: 'demo_pn_' . $b['id'], $aiNumber, 'active', $b['id']]);
+        return;
+    }
     // Le numéro vient de Twilio : il faut les identifiants Twilio pour le brancher
     if (TWILIO_ACCOUNT_SID === '' || TWILIO_AUTH_TOKEN === '') {
         throw new ServiceError('Identifiants Twilio manquants dans config.local.php.');
@@ -154,7 +159,7 @@ function activate_agent(array $b, string $aiNumber): void
 /** Met à jour le prompt de l'agent après une modification de la fiche. */
 function update_agent(array $b): void
 {
-    if ($b['vapi_assistant_id']) {
+    if ($b['vapi_assistant_id'] && !DEMO_MODE) {
         vapi('PATCH', 'assistant/' . $b['vapi_assistant_id'], assistant_payload($b));
     }
 }
@@ -162,7 +167,7 @@ function update_agent(array $b): void
 /** Débranche l'agent du numéro : les appels ne sont plus pris (abonnement arrêté, pause). */
 function pause_agent(array $b): void
 {
-    if ($b['vapi_phone_number_id']) {
+    if ($b['vapi_phone_number_id'] && !DEMO_MODE) {
         vapi('PATCH', 'phone-number/' . $b['vapi_phone_number_id'], ['assistantId' => null]);
     }
     q('UPDATE businesses SET status = ? WHERE id = ?', ['paused', $b['id']]);
@@ -173,6 +178,55 @@ function resume_agent(array $b): void
     if (!$b['vapi_assistant_id'] || !$b['vapi_phone_number_id']) {
         throw new ServiceError('Cet agent n\'a jamais été activé.');
     }
-    vapi('PATCH', 'phone-number/' . $b['vapi_phone_number_id'], ['assistantId' => $b['vapi_assistant_id']]);
+    if (!DEMO_MODE) {
+        vapi('PATCH', 'phone-number/' . $b['vapi_phone_number_id'], ['assistantId' => $b['vapi_assistant_id']]);
+    }
     q('UPDATE businesses SET status = ? WHERE id = ?', ['active', $b['id']]);
+}
+
+/**
+ * Change le numéro de l'agent (erreur de saisie, nouveau numéro Twilio…).
+ * L'ancien numéro est retiré de Vapi, le nouveau y est branché sur le même agent.
+ */
+function change_agent_number(array $b, string $newNumber): void
+{
+    if (!$b['vapi_assistant_id']) {
+        throw new ServiceError('Cet agent n\'a jamais été activé.');
+    }
+    if (DEMO_MODE) {
+        q('UPDATE businesses SET ai_number = ? WHERE id = ?', [$newNumber, $b['id']]);
+        return;
+    }
+    if (TWILIO_ACCOUNT_SID === '' || TWILIO_AUTH_TOKEN === '') {
+        throw new ServiceError('Identifiants Twilio manquants dans config.local.php.');
+    }
+    // Nouveau numéro d'abord : si ça échoue, l'ancien continue de marcher
+    $phone = vapi('POST', 'phone-number', [
+        'provider'         => 'twilio',
+        'number'           => $newNumber,
+        'twilioAccountSid' => TWILIO_ACCOUNT_SID,
+        'twilioAuthToken'  => TWILIO_AUTH_TOKEN,
+        'assistantId'      => $b['status'] === 'active' ? $b['vapi_assistant_id'] : null,
+        'name'             => mb_substr($b['company'], 0, 40),
+    ]);
+    if ($b['vapi_phone_number_id']) {
+        try {
+            vapi('DELETE', 'phone-number/' . $b['vapi_phone_number_id']);
+        } catch (Throwable $e) {
+            error_log('Ancien numéro non retiré de Vapi : ' . $e->getMessage());
+        }
+    }
+    q('UPDATE businesses SET vapi_phone_number_id = ?, ai_number = ? WHERE id = ?', [$phone['id'], $newNumber, $b['id']]);
+}
+
+/** Le numéro de l'agent ne doit jamais être celui du client : son téléphone renverrait vers lui-même. */
+function agent_number_error(array $b, array $client, string $e164): ?string
+{
+    if ($e164 === '') {
+        return 'Numéro invalide. Format attendu : +32 2 123 45 67 ou 02 123 45 67.';
+    }
+    if ($e164 === normalize_phone((string) $b['owner_mobile']) || $e164 === normalize_phone((string) $client['phone'])) {
+        return 'C\'est le numéro du client lui-même : ses appels tourneraient en boucle. Il faut le numéro Twilio acheté pour l\'agent.';
+    }
+    return null;
 }

@@ -1,3 +1,4 @@
 config.local.php
+demo-messages.txt
 .DS_Store
 *.log

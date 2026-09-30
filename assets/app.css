@@ -23,6 +23,9 @@ a{color:var(--accent)}
 .skip:focus{left:16px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 
+/* Bandeau mode démo */
+.demo-bar{background:var(--warning);color:#09090B;text-align:center;font-weight:600;font-size:14px;padding:8px 16px}
+
 /* Logo */
 .logo{display:inline-flex;align-items:center;gap:10px;font:800 20px/1 var(--font-display);color:var(--text);text-decoration:none;letter-spacing:-.02em}
 .logo-mark{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:var(--accent);color:var(--accent-foreground)}

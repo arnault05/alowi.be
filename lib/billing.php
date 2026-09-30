@@ -56,6 +56,9 @@ function start_checkout(array $user, string $plan): string
     if (!isset(PLANS[$plan], STRIPE_PRICES[$plan])) {
         throw new ServiceError('Formule inconnue.');
     }
+    if (DEMO_MODE) {
+        return demo_checkout($user, $plan);
+    }
     $customerId = ensure_stripe_customer($user);
     $params = [
         'mode'     => 'subscription',
@@ -166,8 +169,8 @@ function bill_call(array $business, ?array $sub, string $callId, int $minutes): 
     $usedBefore = $usedAfter - $minutes;
     $extra = max(0, $usedAfter - max($included, $usedBefore));
 
-    // Pas de facturation en plus pendant l'essai gratuit
-    if ($extra > 0 && $sub['status'] !== 'trialing') {
+    // Pas de facturation en plus pendant l'essai gratuit (ni en mode démo)
+    if ($extra > 0 && $sub['status'] !== 'trialing' && !DEMO_MODE) {
         try {
             stripe('POST', 'billing/meter_events', [
                 'event_name' => STRIPE_METER_EVENT,
@@ -206,4 +209,24 @@ function notify_usage(array $business, array $sub, int $used, int $included): vo
             . "Au-delà, votre assistant continue de répondre et chaque minute en plus est facturée " . EXTRA_MINUTE_PRICE . " €.\n\n"
             . "Suivre votre consommation : " . url('compte/') . "\n\n" . BRAND);
     }
+}
+
+/** Mode démo : l'abonnement est créé directement, sans passer par Stripe. */
+function demo_checkout(array $user, string $plan): string
+{
+    $uid = (int) $user['id'];
+    $trial = !$user['had_trial'];
+    $start = date('Y-m-d 00:00:00');
+    $end = date('Y-m-d 00:00:00', strtotime('+1 month'));
+    if (!subscription_for($uid)) {
+        q('INSERT INTO subscriptions (user_id, stripe_customer_id) VALUES (?, ?)', [$uid, 'demo_cus_' . $uid]);
+    }
+    q('UPDATE subscriptions SET stripe_subscription_id = ?, plan = ?, status = ?, period_start = ?, period_end = ?, cancel_at_period_end = 0 WHERE user_id = ?',
+        ['demo_sub_' . $uid, $plan, $trial ? 'trialing' : 'active', $start, $end, $uid]);
+    q('UPDATE users SET had_trial = 1 WHERE id = ?', [$uid]);
+    $b = business_for($uid);
+    if (in_array($b['status'], ['incomplete', 'paused'], true)) {
+        q('UPDATE businesses SET status = ? WHERE id = ?', [$b['vapi_assistant_id'] ? 'active' : 'pending', $b['id']]);
+    }
+    return url('compte/?paiement=ok');
 }

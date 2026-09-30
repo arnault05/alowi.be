@@ -10,7 +10,7 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Code interne et secrets : jamais accessibles depuis le web
 RewriteRule ^lib/ - [F,L]
-RewriteRule ^(config\.php|config\.local\.php|config\.local\.example\.php|schema\.sql|README\.md)$ - [F,L]
+RewriteRule ^(config\.php|config\.local\.php|config\.local\.example\.php|schema\.sql|README\.md|demo-messages\.txt)$ - [F,L]
 RewriteRule (^|/)\.(git|env|DS_Store) - [F,L]
 </IfModule>
 

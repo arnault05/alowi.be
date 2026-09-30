@@ -12,6 +12,7 @@ require_once __DIR__ . '/billing.php';
 require_once __DIR__ . '/agent.php';
 require_once __DIR__ . '/layout.php';
 require_once __DIR__ . '/calls_view.php';
+require_once __DIR__ . '/calls.php';
 
 date_default_timezone_set('Europe/Brussels');
 

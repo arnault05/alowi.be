@@ -1,4 +1,7 @@
 <?php
+
+// true = test en local sans Stripe / Vapi / Twilio (paiements, agents et appels simulés)
+const DEMO_MODE = false;
 /*
  * SECRETS — copier ce fichier en config.local.php et le remplir.
  * Ne JAMAIS envoyer config.local.php sur GitHub (il est dans .gitignore).

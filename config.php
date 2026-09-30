@@ -36,3 +36,8 @@ if (!is_file($localConfig)) {
     exit('Configuration manquante : copiez config.local.example.php en config.local.php et remplissez-le.');
 }
 require $localConfig;
+
+// Mode démo (test en local) : aucun appel à Stripe, Vapi ou Twilio, tout est simulé
+if (!defined('DEMO_MODE')) {
+    define('DEMO_MODE', false);
+}

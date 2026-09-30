@@ -72,6 +72,7 @@ function app_header(string $title, string $active, array $user): void
     ?>
 <body class="app">
 <a class="skip" href="#contenu">Aller au contenu</a>
+<?php if (DEMO_MODE): ?><div class="demo-bar" role="status">Mode démo : paiements, agents et appels sont simulés. Rien n'est facturé.</div><?php endif; ?>
 <header class="topbar">
   <div class="topbar-inner">
     <a class="logo" href="/compte/"><span class="logo-mark"><?= icon('phone', 18) ?></span><span><?= e(BRAND) ?></span></a>
@@ -135,6 +136,7 @@ function auth_header(string $title): void
     page_head($title);
     ?>
 <body class="auth">
+<?php if (DEMO_MODE): ?><div class="demo-bar" role="status">Mode démo : paiements, agents et appels sont simulés. Rien n'est facturé.</div><?php endif; ?>
 <main id="contenu" class="auth-main">
   <a class="logo auth-logo" href="/"><span class="logo-mark"><?= icon('phone', 18) ?></span><span><?= e(BRAND) ?></span></a>
   <div class="auth-card">
