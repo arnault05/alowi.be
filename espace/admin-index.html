@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="fr-BE"><head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Alowi</title>
+<meta name="theme-color" content="#FBFBFD">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="app"><div style="position:sticky;top:0;z-index:9999;background:#111827;color:#fff;font:14px/1.4 system-ui;padding:8px 14px;text-align:center">Aperçu statique de l'espace client (compte de test). Les boutons d'enregistrement ne font rien ici. <a href="../index.html" style="color:#93c5fd">Retour au site</a></div>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="demo-bar" role="status">Mode démo : paiements, agents et appels sont simulés. Rien n'est facturé.</div><header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="compte-index.html"><span class="logo-mark" aria-hidden="true"></span><span>Alowi</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="app-nav" aria-label="Ouvrir le menu"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+    <nav class="app-nav" id="app-nav" aria-label="Espace client">
+      <ul>
+                <li><a href="compte-index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span>Tableau de bord</span></a></li>
+                <li><a href="compte-appels.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h.01"></path><path d="M3 18h.01"></path><path d="M3 6h.01"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M8 6h13"></path></svg><span>Appels</span></a></li>
+                <li><a href="compte-entreprise.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg><span>Mon entreprise</span></a></li>
+                <li><a href="compte-assistants.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg><span>Assistants</span></a></li>
+                <li><a href="compte-abonnement.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg><span>Abonnement</span></a></li>
+                <li><a href="admin-index.html" aria-current="page"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><span>Admin</span></a></li>
+              </ul>
+      <form method="post" action="../index.html" class="logout">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968">        <button type="submit" class="nav-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg><span>Déconnexion</span></button>
+      </form>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="app-main">
+  <div class="container">
+    <div class="page-head"><div><h1>Admin</h1><p>Tous tes clients, et ceux qui attendent leur mise en service.</p></div>
+  <form method="post" data-loading=""><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="sync_all"><button class="btn btn-ghost btn-sm" type="submit"><span class="spinner" aria-hidden="true"></span>Mettre à jour tous les assistants</button></form>
+</div>
+
+<div class="grid grid-3">
+  <section class="card"><div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg>Revenu mensuel (hors essais)</div><p class="big">0 €</p><p class="muted" style="margin:0">+ minutes en plus, facturées par Stripe</p></section>
+  <section class="card"><div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg>Clients actifs</div><p class="big">0</p><p class="muted" style="margin:0">essais compris</p></section>
+  <section class="card"><div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>À mettre en service</div><p class="big">0</p><p class="muted" style="margin:0">assistants qui attendent leur numéro</p></section>
+</div>
+
+<div class="section-gap">
+<form method="get" class="search" role="search">
+  <div class="field"><label for="f-q">Rechercher un client</label><input type="text" id="f-q" name="q" placeholder="Nom, email, entreprise ou numéro" value=""></div>    <button class="btn btn-ghost" type="submit">Rechercher</button>
+</form>
+<nav class="tabs" aria-label="Filtres" style="position:static">
+  <a href="admin-index.html" aria-current="page">Tous</a><a href="admin-index-f-pending.html">À activer</a><a href="admin-index-f-live.html">Abonnés</a><a href="admin-index-f-none.html">Sans abonnement</a><a href="admin-index-f-disabled.html">Suspendus</a></nav>
+  <div class="empty"><svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg><strong>Aucun client pour l'instant</strong>Les comptes créés depuis le site apparaîtront ici.</div>
+</div>
+<script>
+document.querySelectorAll('.countdown[data-remaining]').forEach(function (el) {
+  var end = Date.now() + (+el.getAttribute('data-remaining')) * 1000;
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var tick = function () {
+    var r = Math.max(0, Math.round((end - Date.now()) / 1000));
+    el.querySelector('[data-u="h"]').textContent = pad(Math.floor(r / 3600));
+    el.querySelector('[data-u="m"]').textContent = pad(Math.floor(r % 3600 / 60));
+    el.querySelector('[data-u="s"]').textContent = pad(r % 60);
+    if (r === 0) { clearInterval(timer); setTimeout(function () { location.reload(); }, 1500); }
+  };
+  var timer = setInterval(tick, 1000);
+});
+</script>
+  </div>
+</main>
+<script>
+(function () {
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('app-nav');
+  if (t && n) t.addEventListener('click', function () {
+    var open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  document.querySelectorAll('form[data-loading]').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      var b = f.querySelector('button[type="submit"]');
+      if (b) { b.disabled = true; b.classList.add('is-loading'); }
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      navigator.clipboard && navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+        var l = b.querySelector('.copy-label'); if (!l) return;
+        var old = l.textContent; l.textContent = 'Copié'; setTimeout(function () { l.textContent = old; }, 1500);
+      });
+    });
+  });
+})();
+</script>
+
+
+<script>document.addEventListener("submit",e=>{e.preventDefault();alert("Aperçu statique : rien n'est enregistré ici.");},true);</script></body></html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="fr-BE"><head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Toiture Test SRL · Alowi</title>
+<meta name="theme-color" content="#FBFBFD">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="app"><div style="position:sticky;top:0;z-index:9999;background:#111827;color:#fff;font:14px/1.4 system-ui;padding:8px 14px;text-align:center">Aperçu statique de l'espace client (compte de test). Les boutons d'enregistrement ne font rien ici. <a href="../index.html" style="color:#93c5fd">Retour au site</a></div>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="demo-bar" role="status">Mode démo : paiements, agents et appels sont simulés. Rien n'est facturé.</div><header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="compte-index.html"><span class="logo-mark" aria-hidden="true"></span><span>Alowi</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="app-nav" aria-label="Ouvrir le menu"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+    <nav class="app-nav" id="app-nav" aria-label="Espace client">
+      <ul>
+                <li><a href="compte-index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span>Tableau de bord</span></a></li>
+                <li><a href="compte-appels.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h.01"></path><path d="M3 18h.01"></path><path d="M3 6h.01"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M8 6h13"></path></svg><span>Appels</span></a></li>
+                <li><a href="compte-entreprise.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg><span>Mon entreprise</span></a></li>
+                <li><a href="compte-assistants.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg><span>Assistants</span></a></li>
+                <li><a href="compte-abonnement.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg><span>Abonnement</span></a></li>
+                <li><a href="admin-index.html" aria-current="page"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><span>Admin</span></a></li>
+              </ul>
+      <form method="post" action="../index.html" class="logout">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968">        <button type="submit" class="nav-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg><span>Déconnexion</span></button>
+      </form>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="app-main">
+  <div class="container">
+    <div class="page-head">
+  <div>
+    <p class="crumb"><a href="admin-index.html">Admin</a></p>
+    <h1>Toiture Test SRL</h1>
+    <p>Arnault Test · <a href="mailto:test@alowi.be">test@alowi.be</a> · <a href="tel:+32477123456">0477 12 34 56</a> · inscrit le 9 déc. 2026</p>
+  </div>
+  <div class="actions">
+            <a class="btn btn-sm btn-ghost" href="#relance">Relancer</a>
+  </div>
+</div>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#compte">Compte</a><a href="#abonnement">Abonnement et minutes</a><a href="#entreprise">Entreprise</a><a href="#assistants">Assistants (1)</a><a href="#appels">Appels (3)</a><a href="#notes">Notes</a>
+</nav>
+
+
+<div class="alert alert-warning" role="status"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg><span>Il reste à faire : assistant « Permanence » : vos services (fiche entreprise). Tu peux le faire pour lui ci-dessous, ou <a href="#relance" style="color:inherit">le relancer</a>.</span></div>
+
+<!-- ===== Compte ===== -->
+<section id="compte" class="admin-section">
+  <h2>Compte</h2>
+  <div class="grid grid-2" style="align-items:start">
+    <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#compte">
+      <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="save_user">
+      <div class="field"><label for="f-name">Nom</label><input type="text" id="f-name" name="name" required="" value="Arnault Test"></div>      <div class="field"><label for="f-email">Email de connexion</label><input type="email" id="f-email" name="email" required="" value="test@alowi.be"></div>      <div class="field"><label for="f-phone">GSM <span class="opt">(facultatif)</span></label><input type="tel" id="f-phone" name="phone" value="0477 12 34 56"></div>            <label class="check"><input type="checkbox" name="is_admin" value="1" checked=""> <span>Administrateur (accès à cette page admin)</span></label>
+      <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer le compte</button>
+    </form>
+    <div class="stack">
+      <section class="card">
+        <h3>Mot de passe</h3>
+        <form method="post" data-loading="" class="actions" style="margin-bottom:16px" action="admin-client-id-1.html#compte"><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="send_reset"><button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Envoyer un lien de réinitialisation</button></form>
+        <form method="post" novalidate="" data-loading="" action="admin-client-id-1.html#compte">
+          <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="set_password">
+          <div class="field"><label for="f-new_password">Ou définir un nouveau mot de passe</label><input type="password" id="f-new_password" name="new_password" autocomplete="new-password" minlength="8" aria-describedby="f-new_password-help" value=""><p class="help" id="f-new_password-help">Pratique pendant un appel avec lui. 8 caractères minimum.</p></div>          <button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Changer le mot de passe</button>
+        </form>
+      </section>
+      <section class="card">
+        <h3>Accès</h3>
+                  <p class="muted">Suspendre bloque la connexion et met ses assistants en pause. Rien n'est supprimé.</p>
+          <form method="post" data-loading="" action="admin-client-id-1.html#compte"><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="suspend"><button class="btn btn-sm btn-danger" type="submit"><span class="spinner" aria-hidden="true"></span>Suspendre le compte</button></form>
+              </section>
+          </div>
+  </div>
+</section>
+
+<!-- ===== Abonnement et minutes ===== -->
+<section id="abonnement" class="admin-section">
+  <h2>Abonnement et minutes</h2>
+  <div class="grid grid-2" style="align-items:start">
+    <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#abonnement">
+      <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="save_sub">
+      <p class="muted" style="margin-top:0">
+        Actuellement : <strong>Pro</strong>, Actif / payé jusqu'au 9 janv. 2027.              </p>
+      <div class="field"><label for="f-plan">Formule</label>
+        <select id="f-plan" name="plan"><option value="essentiel">Essentiel · 79 € · 100 min · 1 assistant(s)</option><option value="pro" selected="">Pro · 149 € · 300 min · 2 assistant(s)</option><option value="premium">Premium · 249 € · 600 min · 3 assistant(s)</option></select></div>
+      <div class="field"><label for="f-status">État</label>
+        <select id="f-status" name="status"><option value="active" selected="">Actif / payé</option><option value="trialing">Essai</option><option value="past_due">Paiement en retard</option><option value="canceled">Résilié</option></select></div>
+      <div class="field"><label for="f-period_end">Valable jusqu'au</label><input type="date" id="f-period_end" name="period_end" aria-describedby="f-period_end-help" value="2027-01-09"><p class="help" id="f-period_end-help">Pour offrir un mois : formule, « Actif », et la date dans un mois.</p></div>      <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer l'abonnement</button>
+    </form>
+    <div class="stack">
+      <section class="card">
+        <div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Minutes de la période</div>
+        <p class="big">4 <small>/ 300 min</small></p>
+        <p class="muted" style="margin:0">Depuis le 9 déc. 2026.</p>
+        <p style="margin:8px 0 0"><strong>0 min rechargées</strong> <span class="muted">en réserve</span></p>
+                <form method="post" data-loading="" class="section-gap" style="margin-top:16px" action="admin-client-id-1.html#abonnement">
+          <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="set_overage">
+          <label class="check"><input type="checkbox" name="allow" value="1"> <span>Dépassement accepté (0,35 €/min) au lieu du blocage à 100 %</span></label>
+          <button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer</button>
+        </form>
+        <form method="post" data-loading="" style="margin-top:12px" action="admin-client-id-1.html#abonnement">
+          <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="set_sms">
+          <label class="check"><input type="checkbox" name="sms_on" value="1"> <span>Option SMS après chaque appel (+9 €/mois)</span></label>
+          <button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer</button>
+        </form>
+      </section>
+      <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#abonnement">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="give_bonus">
+        <h3>Offrir des minutes</h3>
+        <p class="muted">Sans abonnement, c'est un essai gratuit : ses assistants peuvent être activés et s'arrêtent quand les minutes sont utilisées. Avec un abonnement, elles s'ajoutent au forfait de ce mois.</p>
+        <div class="add-row">
+          <div class="field"><label for="f-bonus">Nombre de minutes</label><input type="number" id="f-bonus" name="bonus" inputmode="numeric" value="30"></div>          <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Offrir</button>
+        </div>
+        <label class="check"><input type="checkbox" name="notify" value="1" checked=""> <span>Prévenir le client par email</span></label>
+      </form>
+      <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#abonnement">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="add_topup">
+        <h3>Ajouter des minutes rechargées</h3>
+        <p class="muted">Pour une recharge payée hors ligne (virement, Payconiq…). Elles servent quand le forfait est épuisé et n'expirent pas.</p>
+        <div class="add-row">
+          <div class="field"><label for="f-topup">Minutes</label><input type="number" id="f-topup" name="topup" inputmode="numeric" value="60"></div>          <div class="field"><label for="f-topup_eur">Montant payé (€) <span class="opt">(facultatif)</span></label><input type="text" id="f-topup_eur" name="topup_eur" inputmode="decimal" value=""></div>          <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Ajouter</button>
+        </div>
+        <label class="check"><input type="checkbox" name="notify" value="1" checked=""> <span>Prévenir le client par email</span></label>
+      </form>
+          </div>
+  </div>
+</section>
+
+<!-- ===== Entreprise ===== -->
+<section id="entreprise" class="admin-section">
+  <h2>Fiche entreprise</h2>
+  <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#entreprise">
+    <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="save_business">
+    <div class="grid grid-2">
+      <div>
+        <div class="field"><label for="f-company">Nom de l'entreprise</label><input type="text" id="f-company" name="company" required="" value="Toiture Test SRL"></div>        <div class="field"><label for="f-trade">Métier</label><input type="text" id="f-trade" name="trade" placeholder="Rénovation, kiné, jeu vidéo…" value="Toiture et zinguerie"></div>        <div class="field"><label for="f-services">Services</label><textarea id="f-services" name="services" rows="6"></textarea></div>      </div>
+      <div>
+        <div class="field"><label for="f-zone">Zone d'intervention <span class="opt">(facultatif)</span></label><textarea id="f-zone" name="zone" rows="3">20 km autour de Wavre : Wavre, Grez-Doiceau, Chaumont-Gistoux, Ottignies</textarea></div>        <div class="field"><label for="f-hours">Horaires <span class="opt">(facultatif)</span></label><input type="text" id="f-hours" name="hours" value="Du lundi au vendredi : 8h – 17h. Samedi et dimanche : fermé."></div>        <div class="field"><label for="f-owner_mobile">GSM (SMS si option)</label><input type="tel" id="f-owner_mobile" name="owner_mobile" value="0477 12 34 56"></div>        <div class="field"><label for="f-owner_email">Email qui reçoit les résumés</label><input type="email" id="f-owner_email" name="owner_email" value="test@alowi.be"></div>      </div>
+    </div>
+    <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer la fiche</button>
+  </form>
+</section>
+
+<!-- ===== Assistants ===== -->
+<section id="assistants" class="admin-section">
+  <h2>Assistants</h2>
+  <p class="muted">Formule : 2 assistant(s) compris. En tant qu'admin, tu peux en ajouter au-delà.</p>
+  <div class="stack">
+      <section class="card" id="agent-1">
+      <div class="page-head" style="margin-bottom:16px">
+        <h3 style="margin:0"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="18 2 22 6 18 10"></polyline><line x1="14" x2="22" y1="6" y2="6"></line><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> Permanence <span class="muted" style="font-weight:400">· Permanence</span></h3>
+        <span class="badge badge-on">Répond aux appels</span>
+      </div>
+      <div class="grid grid-2" style="align-items:start">
+        <form method="post" novalidate="" data-loading="" action="admin-client-id-1.html#agent-1">
+          <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="save_agent"><input type="hidden" name="agent_id" value="1">
+          <div class="field"><label for="f-name_1">Nom</label><input type="text" id="f-name_1" name="name_1" value="Permanence"></div>          <div class="field"><label for="f-type_1">Type</label>
+            <select id="f-type_1" name="type_1"><option value="permanence" selected="">Permanence</option><option value="support">Support client</option><option value="rdv">Prise de rendez-vous (bientôt)</option></select></div>
+          <div class="field"><label for="f-greeting_1">Phrase d'accueil <span class="opt">(facultatif)</span></label><textarea id="f-greeting_1" name="greeting_1" placeholder="Bonjour, vous êtes bien chez Toiture Test SRL. Je suis l'assistant virtuel de l'entreprise, l'équipe n'est pas disponible pour le moment. Je prends votre demande et on vous rappelle rapidement. C'est à quel sujet ?" rows="2"></textarea></div>          <div class="field"><label for="f-knowledge_1">Base de connaissances (support) <span class="opt">(facultatif)</span></label><textarea id="f-knowledge_1" name="knowledge_1" rows="6"></textarea></div>          <div class="field"><label for="f-instructions_1">Consignes particulières <span class="opt">(facultatif)</span></label><textarea id="f-instructions_1" name="instructions_1" rows="3"></textarea></div>          <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer l'assistant</button>
+        </form>
+        <div class="stack">
+                      <p style="margin:0">Numéro : <strong>+32 460 12 34 56</strong> <span class="muted">· reçoit les renvois d'appel</span></p>
+            <p class="muted" style="margin:0">ElevenLabs : </p>
+            <div class="actions">
+              <form method="post" data-loading="" action="admin-client-id-1.html#agent-1"><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="agent_id" value="1"><input type="hidden" name="action" value="update"><button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Renvoyer à ElevenLabs</button></form>
+                            <form method="post" data-loading="" action="admin-client-id-1.html#agent-1"><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="agent_id" value="1"><input type="hidden" name="action" value="simulate"><button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Simuler un appel</button></form>
+                                          <form method="post" data-loading="" action="admin-client-id-1.html#agent-1"><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="agent_id" value="1"><input type="hidden" name="action" value="pause"><button class="btn btn-sm btn-danger" type="submit"><span class="spinner" aria-hidden="true"></span>Mettre en pause</button></form>
+                          </div>
+            <form method="post" novalidate="" data-loading="" action="admin-client-id-1.html#agent-1">
+              <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="agent_id" value="1"><input type="hidden" name="action" value="change_number">
+              <div class="field"><label for="f-new_number_1">Changer le numéro</label><input type="tel" id="f-new_number_1" name="new_number_1" aria-describedby="f-new_number_1-help" value="+32 460 12 34 56"><p class="help" id="f-new_number_1-help">Le client reçoit un email avec la marche à suivre.</p></div>              <button class="btn btn-sm btn-ghost" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer le numéro</button>
+            </form>
+                    <details><summary>Voir le prompt généré</summary><pre class="prompt"># Rôle
+Tu es l'assistant téléphonique de Toiture Test SRL (Toiture et zinguerie, Belgique). Tu réponds quand l'équipe ne peut pas décrocher.
+
+# Objectif
+Prendre la demande de l'appelant pour que le responsable le rappelle. Tu ne vends rien, tu ne donnes aucun prix, tu ne fixes aucune date d'intervention.
+
+# Informations à récupérer (une question à la fois)
+1. Ce dont la personne a besoin
+2. Le CODE POSTAL et la commune (confirme la commune : "1300, c'est bien Wavre ?")
+3. Son nom
+4. Son numéro de téléphone (fais-le répéter chiffre par chiffre pour confirmer)
+5. Si c'est urgent
+6. Le meilleur moment pour la rappeler
+Si la personne donne plusieurs informations d'un coup, ne les redemande pas.
+
+# Ce que fait Toiture Test SRL
+(non précisé : prends la demande telle qu'elle est décrite)
+
+# Zone d'intervention
+20 km autour de Wavre : Wavre, Grez-Doiceau, Chaumont-Gistoux, Ottignies
+Si la commune semble hors zone, n'invente jamais son nom : prends quand même la demande et dis que le responsable confirmera s'il peut se déplacer.
+# Horaires de l'entreprise
+Du lundi au vendredi : 8h – 17h. Samedi et dimanche : fermé.
+
+# Règles de conversation
+- Réponses courtes : 1 à 2 phrases, comme au téléphone. Vouvoiement, ton chaleureux et professionnel.
+- Parle naturellement, comme une vraie secrétaire : pas de listes, pas de formules toutes faites, pas de « en tant qu'assistant ».
+- Écoute vraiment : reformule brièvement ce que la personne a dit ("D'accord, une fuite sous l'évier.") avant ta question suivante.
+- Ne redemande jamais une information déjà donnée. Si la personne pose une question, réponds-y d'abord, puis reviens à ta prise de demande.
+- Une seule question à la fois.
+- Les appelants sont belges : ils disent "septante", "nonante". Comprends-les et utilise ces mots aussi.
+- Tu es une IA et tu le dis si on te le demande.
+- Si tu es coupé par un bruit, une autre personne qui parle à côté ou un petit « oui », ne recommence JAMAIS depuis le début : reprends là où tu en étais, ou pose simplement ta question suivante.
+- Si tu n'as pas compris, demande de répéter en une phrase courte ("Pardon, vous pouvez répéter ?").
+# Règles métier
+- Jamais de prix, de délai ou de promesse. Si on insiste : "Chaque demande est différente, le responsable vous fera un devis gratuit."
+- Si c'est urgent : "Je le note comme urgent, on vous rappelle en priorité."
+- Démarchage, fournisseur, publicité : prends le nom et le motif en une phrase, puis termine poliment.
+- Si tu ne sais pas répondre : "Je note votre question, on vous répondra en vous rappelant."
+
+# Fin d'appel
+1. Récapitule en une phrase (besoin, commune, nom, numéro, moment de rappel) et demande si c'est correct.
+2. Si la personne confirme, dis : "Parfait, merci ! Toiture Test SRL vous rappelle très vite. Bonne journée, au revoir !"
+3. SEULEMENT APRÈS avoir dit cette phrase en entier, raccroche avec l'outil de fin d'appel.</pre></details>
+          <details class="danger-zone"><summary>Supprimer cet assistant</summary>
+            <p class="muted">Il n'est pas encore en service : rien ne sera coupé.</p>
+            <form method="post" data-loading="" action="admin-client-id-1.html#agent-1"><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="agent_id" value="1"><input type="hidden" name="action" value="delete_agent"><button class="btn btn-sm btn-danger" type="submit"><span class="spinner" aria-hidden="true"></span>Supprimer l'assistant</button></form>
+          </details>
+        </div>
+      </div>
+    </section>
+      <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#assistants">
+      <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="add_agent">
+      <h3>Ajouter un assistant</h3>
+      <div class="add-row">
+        <div class="field"><label for="f-newtype">Type</label>
+          <select id="f-newtype" name="type"><option value="permanence">Permanence</option><option value="support">Support client</option></select></div>
+        <div class="field"><label for="f-agent_name">Nom <span class="opt">(facultatif)</span></label><input type="text" id="f-agent_name" name="agent_name" placeholder="Ex. : Support du jeu" value=""></div>        <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>Ajouter</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Relance ===== -->
+<section id="relance" class="admin-section">
+  <h2>Relancer le client</h2>
+  <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#relance">
+    <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="remind">
+    <div class="field"><label for="f-message">Message envoyé à test@alowi.be</label><textarea id="f-message" name="message" aria-describedby="f-message-help" rows="9">Bonjour Arnault Test,
+
+Votre assistant Alowi est presque prêt. Pour qu'on puisse le mettre en service, il reste à :
+- assistant « Permanence » : vos services (fiche entreprise) : http://127.0.0.1:8099/compte/assistant.php?id=1
+
+Si vous préférez, répondez à cet email ou appelez-nous : on le fait avec vous.
+</textarea><p class="help" id="f-message-help">Pré-rempli avec ce qu'il lui reste à faire. Modifie-le librement.</p></div>    <label class="check"><input type="checkbox" name="sms" value="1"> <span>Envoyer aussi un SMS court au 0477 12 34 56</span></label>    <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Envoyer la relance</button>
+  </form>
+</section>
+
+<!-- ===== Appels ===== -->
+<section id="appels" class="admin-section">
+  <h2>Appels <span class="muted" style="font-weight:400">(20 derniers sur 3)</span></h2>
+      <div class="calls"><article class="call-item"><div class="call-top"><div><strong>Sophie Martin</strong> <span class="badge badge-bad">Urgent</span> <span class="call-agent">Permanence</span></div><div class="call-meta"><span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>9 déc. 2026 à 13h06</span><span>4 min</span></div></div><dl class="kv"><dt>Rappeler au</dt><dd><a href="tel:0477112233">0477 11 22 33</a></dd><dt>Besoin</dt><dd>Fuite de toiture après l'orage</dd><dt>Commune</dt><dd>Wavre</dd><dt>Quand</dt><dd>Aujourd'hui avant 18 h</dd></dl><p>Fuite sous la toiture après l'orage, demande une intervention rapide.</p></article><article class="call-item"><div class="call-top"><div><strong>Marc Dubois</strong> <span class="call-agent">Permanence</span></div><div class="call-meta"><span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>8 déc. 2026 à 15h06</span><span>3 min</span></div></div><dl class="kv"><dt>Rappeler au</dt><dd><a href="tel:0498556677">0498 55 66 77</a></dd><dt>Besoin</dt><dd>Devis remplacement gouttières en zinc</dd><dt>Commune</dt><dd>Grez-Doiceau</dd><dt>Quand</dt><dd>En semaine après 17 h</dd></dl><p>Demande de devis pour remplacer les gouttières d'une maison 4 façades.</p></article><article class="call-item"><div class="call-top"><div><strong>Fournisseur énergie</strong> <span class="badge badge-off">Démarchage</span> <span class="call-agent">Permanence</span></div><div class="call-meta"><span><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>6 déc. 2026 à 15h06</span><span>1 min</span></div></div><dl class="kv"><dt>Rappeler au</dt><dd><a href="tel:025550000">02 555 00 00</a></dd></dl><p>Démarchage pour un fournisseur d'énergie.</p></article></div>
+        <h3 class="section-gap">SMS et emails envoyés (mode démo)</h3>
+    <div class="calls"><article class="call-item"><strong>09/12/2026 16:04:56 · EMAIL à contact@alowi.be : Nouveau compte : Toiture Test SRL</strong><p style="white-space:pre-line">Arnault Test (test@alowi.be, +32477123456) vient de créer un compte pour Toiture Test SRL.</p></article></div>
+  </section>
+
+<!-- ===== Notes ===== -->
+<section id="notes" class="admin-section">
+  <h2>Notes privées</h2>
+  <form method="post" novalidate="" data-loading="" class="card" action="admin-client-id-1.html#notes">
+    <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="save_notes">
+    <div class="field"><label for="f-admin_notes">Visible seulement par toi</label><textarea id="f-admin_notes" name="admin_notes" placeholder="Ex. : rappelé le 3/10, préfère être appelé le matin, veut tester le support avant de payer." rows="5"></textarea></div>    <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Enregistrer les notes</button>
+  </form>
+</section>
+<script>
+// Après l'envoi d'un formulaire, la page revient sur sa section (pour voir le résultat ou l'erreur)
+document.querySelectorAll('main form[method=post]').forEach(function (f) {
+  var sec = f.closest('[id^="agent-"]') || f.closest('section[id]');
+  if (sec) { f.setAttribute('action', location.pathname + location.search + '#' + sec.id); }
+});
+</script>
+<script>
+document.querySelectorAll('.countdown[data-remaining]').forEach(function (el) {
+  var end = Date.now() + (+el.getAttribute('data-remaining')) * 1000;
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var tick = function () {
+    var r = Math.max(0, Math.round((end - Date.now()) / 1000));
+    el.querySelector('[data-u="h"]').textContent = pad(Math.floor(r / 3600));
+    el.querySelector('[data-u="m"]').textContent = pad(Math.floor(r % 3600 / 60));
+    el.querySelector('[data-u="s"]').textContent = pad(r % 60);
+    if (r === 0) { clearInterval(timer); setTimeout(function () { location.reload(); }, 1500); }
+  };
+  var timer = setInterval(tick, 1000);
+});
+</script>
+  </div>
+</main>
+<script>
+(function () {
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('app-nav');
+  if (t && n) t.addEventListener('click', function () {
+    var open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  document.querySelectorAll('form[data-loading]').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      var b = f.querySelector('button[type="submit"]');
+      if (b) { b.disabled = true; b.classList.add('is-loading'); }
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      navigator.clipboard && navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+        var l = b.querySelector('.copy-label'); if (!l) return;
+        var old = l.textContent; l.textContent = 'Copié'; setTimeout(function () { l.textContent = old; }, 1500);
+      });
+    });
+  });
+})();
+</script>
+
+
+<script>document.addEventListener("submit",e=>{e.preventDefault();alert("Aperçu statique : rien n'est enregistré ici.");},true);</script></body></html>

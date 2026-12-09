@@ -1,0 +1,165 @@
+<!DOCTYPE html><html lang="fr-BE"><head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Abonnement · Alowi</title>
+<meta name="theme-color" content="#FBFBFD">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="app"><div style="position:sticky;top:0;z-index:9999;background:#111827;color:#fff;font:14px/1.4 system-ui;padding:8px 14px;text-align:center">Aperçu statique de l'espace client (compte de test). Les boutons d'enregistrement ne font rien ici. <a href="../index.html" style="color:#93c5fd">Retour au site</a></div>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="demo-bar" role="status">Mode démo : paiements, agents et appels sont simulés. Rien n'est facturé.</div><header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="compte-index.html"><span class="logo-mark" aria-hidden="true"></span><span>Alowi</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="app-nav" aria-label="Ouvrir le menu"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+    <nav class="app-nav" id="app-nav" aria-label="Espace client">
+      <ul>
+                <li><a href="compte-index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span>Tableau de bord</span></a></li>
+                <li><a href="compte-appels.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h.01"></path><path d="M3 18h.01"></path><path d="M3 6h.01"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M8 6h13"></path></svg><span>Appels</span></a></li>
+                <li><a href="compte-entreprise.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg><span>Mon entreprise</span></a></li>
+                <li><a href="compte-assistants.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg><span>Assistants</span></a></li>
+                <li><a href="compte-abonnement.html" aria-current="page"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg><span>Abonnement</span></a></li>
+                <li><a href="admin-index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><span>Admin</span></a></li>
+              </ul>
+      <form method="post" action="../index.html" class="logout">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968">        <button type="submit" class="nav-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg><span>Déconnexion</span></button>
+      </form>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="app-main">
+  <div class="container">
+    <div class="page-head">
+  <div><h1>Abonnement</h1><p>Gérez votre formule, votre carte et vos factures.</p></div>
+</div>
+
+      <div class="grid grid-2">
+    <div class="card">
+      <div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg>Votre formule</div>
+      <p class="big">Pro <small>149 €/mois HTVA</small></p>
+      <p><span class="badge badge-on">Actif</span></p>
+      <p class="muted">300 minutes incluses par mois, 2 assistants. Utilisé : <strong>4 / 300 min</strong>.</p>
+              <p>Prochain renouvellement : <strong>9 janv. 2027</strong>.</p>
+          </div>
+    <div class="card">
+      <div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Vos minutes</div>
+            <p class="big">296 <small>min restantes ce mois-ci</small></p>
+      <p class="muted">4 utilisées sur les 300 de votre forfait, remise à zéro le 9 janv. 2027.</p>
+      <p style="margin:0"><strong>0 min rechargées</strong> <span class="muted">en réserve : elles prennent le relais quand le forfait est épuisé et n'expirent pas.</span></p>
+      <p class="help" style="margin:12px 0 0">Quand il n'y a plus de minutes, vos assistants se mettent en pause : vous ne payez jamais plus que prévu.</p>    </div>
+  </div>
+
+  <section class="section-gap" id="recharger" aria-labelledby="recharger-t">
+    <h2 id="recharger-t">Recharger des minutes</h2>
+    <p class="muted">Paiement unique, sans abonnement en plus. Les minutes s'ajoutent tout de suite et n'expirent pas.</p>
+    <div class="packs">
+            <form method="post" data-loading="" class="pack">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="topup"><input type="hidden" name="pack" value="p60">
+        <p class="pack-min">60 <small>minutes</small></p>
+        <p class="pack-price">25 € <small>HTVA</small></p>
+        <p class="muted pack-unit">0,42 € la minute</p>
+        <button class="btn btn-primary btn-full" type="submit"><span class="spinner" aria-hidden="true"></span>Recharger</button>
+      </form>
+            <form method="post" data-loading="" class="pack">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="topup"><input type="hidden" name="pack" value="p150">
+        <p class="pack-min">150 <small>minutes</small></p>
+        <p class="pack-price">55 € <small>HTVA</small></p>
+        <p class="muted pack-unit">0,37 € la minute</p>
+        <button class="btn btn-primary btn-full" type="submit"><span class="spinner" aria-hidden="true"></span>Recharger</button>
+      </form>
+            <form method="post" data-loading="" class="pack">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="topup"><input type="hidden" name="pack" value="p300">
+        <p class="pack-min">300 <small>minutes</small></p>
+        <p class="pack-price">99 € <small>HTVA</small></p>
+        <p class="muted pack-unit">0,33 € la minute</p>
+        <button class="btn btn-primary btn-full" type="submit"><span class="spinner" aria-hidden="true"></span>Recharger</button>
+      </form>
+          </div>
+    <p class="muted" style="margin-top:12px">Vous rechargez souvent ? Une formule avec plus de minutes chaque mois vous reviendra moins cher.</p>
+  </section>
+  <form method="post" data-loading="" class="card section-gap" id="sms">
+    <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="sms_addon"><input type="hidden" name="on" value="1">
+    <div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>Option : SMS après chaque appel <span class="badge " style="margin-left:auto">Non activée</span></div>
+    <p>Inclus dans toutes les formules : le résumé de chaque appel <strong>par email</strong> et dans votre espace. Avec l'option, vous recevez <strong>en plus un SMS</strong> sur votre GSM dès que l'appel se termine : nom, numéro et demande de l'appelant.</p>
+    <p class="big" style="margin:0 0 12px">+9 € <small>/mois HTVA, sans engagement</small></p>
+              <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Activer les SMS (+9 €/mois)</button>
+      </form>
+    <section class="section-gap" aria-labelledby="changer">
+    <h2 id="changer">Changer de formule</h2>
+    <div class="plans">
+            <div class="plan">
+        <h3>Essentiel</h3>
+        <p class="price">79€<small> /mois HTVA</small></p>
+        <ul>
+          <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>100 minutes</strong> par mois</span></li>
+          <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>1 assistant</strong></span></li>
+        </ul>
+                <form method="post" data-loading=""><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="change_plan"><input type="hidden" name="plan" value="essentiel"><button class="btn btn-ghost btn-full" type="submit"><span class="spinner" aria-hidden="true"></span>Passer à Essentiel</button></form>
+              </div>
+            <div class="plan current">
+        <h3>Pro</h3>
+        <p class="price">149€<small> /mois HTVA</small></p>
+        <ul>
+          <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>300 minutes</strong> par mois</span></li>
+          <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>2 assistants</strong></span></li>
+        </ul>
+                  <p class="badge badge-on" style="align-self:flex-start">Votre formule</p>
+              </div>
+            <div class="plan">
+        <h3>Premium</h3>
+        <p class="price">249€<small> /mois HTVA</small></p>
+        <ul>
+          <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>600 minutes</strong> par mois</span></li>
+          <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"></path></svg><span><strong>3 assistants</strong></span></li>
+        </ul>
+                <form method="post" data-loading=""><input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968"><input type="hidden" name="action" value="change_plan"><input type="hidden" name="plan" value="premium"><button class="btn btn-primary btn-full" type="submit"><span class="spinner" aria-hidden="true"></span>Passer à Premium</button></form>
+              </div>
+          </div>
+  </section>
+  <script>
+document.querySelectorAll('.countdown[data-remaining]').forEach(function (el) {
+  var end = Date.now() + (+el.getAttribute('data-remaining')) * 1000;
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var tick = function () {
+    var r = Math.max(0, Math.round((end - Date.now()) / 1000));
+    el.querySelector('[data-u="h"]').textContent = pad(Math.floor(r / 3600));
+    el.querySelector('[data-u="m"]').textContent = pad(Math.floor(r % 3600 / 60));
+    el.querySelector('[data-u="s"]').textContent = pad(r % 60);
+    if (r === 0) { clearInterval(timer); setTimeout(function () { location.reload(); }, 1500); }
+  };
+  var timer = setInterval(tick, 1000);
+});
+</script>
+  </div>
+</main>
+<script>
+(function () {
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('app-nav');
+  if (t && n) t.addEventListener('click', function () {
+    var open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  document.querySelectorAll('form[data-loading]').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      var b = f.querySelector('button[type="submit"]');
+      if (b) { b.disabled = true; b.classList.add('is-loading'); }
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      navigator.clipboard && navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+        var l = b.querySelector('.copy-label'); if (!l) return;
+        var old = l.textContent; l.textContent = 'Copié'; setTimeout(function () { l.textContent = old; }, 1500);
+      });
+    });
+  });
+})();
+</script>
+
+
+<script>document.addEventListener("submit",e=>{e.preventDefault();alert("Aperçu statique : rien n'est enregistré ici.");},true);</script></body></html>

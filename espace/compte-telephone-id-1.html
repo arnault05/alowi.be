@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="fr-BE"><head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brancher mon téléphone · Alowi</title>
+<meta name="theme-color" content="#FBFBFD">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body class="app"><div style="position:sticky;top:0;z-index:9999;background:#111827;color:#fff;font:14px/1.4 system-ui;padding:8px 14px;text-align:center">Aperçu statique de l'espace client (compte de test). Les boutons d'enregistrement ne font rien ici. <a href="../index.html" style="color:#93c5fd">Retour au site</a></div>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="demo-bar" role="status">Mode démo : paiements, agents et appels sont simulés. Rien n'est facturé.</div><header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="compte-index.html"><span class="logo-mark" aria-hidden="true"></span><span>Alowi</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="app-nav" aria-label="Ouvrir le menu"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
+    <nav class="app-nav" id="app-nav" aria-label="Espace client">
+      <ul>
+                <li><a href="compte-index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span>Tableau de bord</span></a></li>
+                <li><a href="compte-appels.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h.01"></path><path d="M3 18h.01"></path><path d="M3 6h.01"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M8 6h13"></path></svg><span>Appels</span></a></li>
+                <li><a href="compte-entreprise.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg><span>Mon entreprise</span></a></li>
+                <li><a href="compte-assistants.html" aria-current="page"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 8V4H8"></path><rect width="16" height="12" x="4" y="8" rx="2"></rect><path d="M2 14h2"></path><path d="M20 14h2"></path><path d="M15 13v2"></path><path d="M9 13v2"></path></svg><span>Assistants</span></a></li>
+                <li><a href="compte-abonnement.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg><span>Abonnement</span></a></li>
+                <li><a href="admin-index.html"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><span>Admin</span></a></li>
+              </ul>
+      <form method="post" action="../index.html" class="logout">
+        <input type="hidden" name="csrf" value="5c008b5676cd35acdaeef227729cc7f00c7f080151306711c0c38497168af968">        <button type="submit" class="nav-btn"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg><span>Déconnexion</span></button>
+      </form>
+    </nav>
+  </div>
+</header>
+<main id="contenu" class="app-main">
+  <div class="container">
+    <div class="page-head">
+  <div><p class="crumb"><a href="compte-assistant-id-1.html">Permanence</a></p><h1>Brancher votre téléphone</h1><p>Vous gardez votre numéro. Votre téléphone envoie simplement vers l'assistant les appels que vous ne prenez pas.</p></div>
+</div>
+
+  <section class="card">
+    <div class="card-title"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>Numéro de votre assistant</div>
+    <div class="number">
+      <strong>+32 460 12 34 56</strong>
+      <button type="button" class="btn btn-sm btn-ghost" data-copy="+32 460 12 34 56"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button>
+    </div>
+    <p class="muted" style="margin:16px 0 0">Ne donnez pas ce numéro à vos clients : ils continuent d'appeler votre numéro habituel.</p>
+  </section>
+
+  <section class="card section-gap">
+    <h2>Comment ça marche</h2>
+    <p>Votre téléphone peut <strong>transférer un appel</strong> vers l'assistant dans 3 situations. Chaque situation a son code. Vous tapez chaque code <strong>une seule fois</strong> : il reste actif tant que vous ne l'annulez pas, même si vous éteignez votre téléphone.</p>
+    <div class="situations">
+      <div class="situation"><span class="situation-n">1</span><div><span class="badge badge-on">Indispensable</span><strong>Vous ne décrochez pas</strong><p>Vous êtes sur un chantier, au volant, occupé. Le téléphone sonne 20 secondes, puis l'assistant décroche à votre place.</p></div></div>
+      <div class="situation"><span class="situation-n">2</span><div><span class="badge badge-wait">Conseillé</span><strong>Vous êtes déjà au téléphone</strong><p>Un client appelle pendant que vous parlez à quelqu'un d'autre. Au lieu d'entendre « occupé », il tombe sur l'assistant.</p></div></div>
+      <div class="situation"><span class="situation-n">3</span><div><span class="badge badge-wait">Conseillé</span><strong>Votre téléphone est éteint ou sans réseau</strong><p>Batterie à plat, mode avion, cave ou campagne sans réseau : l'assistant répond quand même.</p></div></div>
+    </div>
+  </section>
+
+  <section class="card section-gap">
+    <h2>Comment taper un code</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div><strong>Ouvrez l'application Téléphone</strong><p>Celle qui sert à appeler, sur l'écran avec le clavier des chiffres.</p></div></li>
+      <li><span class="n">2</span><div><strong>Tapez le code en entier</strong><p>Ou appuyez sur « Copier » ci-dessous puis collez-le (appui long dans la zone du numéro › Coller). Pour le <strong>+</strong>, restez appuyé sur la touche <strong>0</strong>.</p></div></li>
+      <li><span class="n">3</span><div><strong>Appuyez sur le bouton vert, comme pour appeler</strong><p>Le téléphone n'appelle personne : il affiche juste un message, par exemple « Renvoi activé » ou « Enregistrement réussi ». Fermez ce message, c'est fait.</p></div></li>
+    </ol>
+      </section>
+
+  <section class="card section-gap">
+    <h2>Vos 3 codes</h2>
+    <p class="muted">Faites-les dans l'ordre. Recommencez les étapes ci-dessus pour chacun.</p>
+    <div class="codes">
+      <div class="code code-main"><span><strong>Code 1 · Vous ne décrochez pas</strong> (indispensable)</span><code>**61*+32 460 12 34 56*11*20#</code><button type="button" class="btn btn-sm btn-ghost" data-copy="**61*+32 460 12 34 56*11*20#"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button></div>
+      <div class="code"><span><strong>Code 2 · Vous êtes déjà au téléphone</strong></span><code>**67*+32 460 12 34 56*11#</code><button type="button" class="btn btn-sm btn-ghost" data-copy="**67*+32 460 12 34 56*11#"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button></div>
+      <div class="code"><span><strong>Code 3 · Téléphone éteint ou sans réseau</strong></span><code>**62*+32 460 12 34 56*11#</code><button type="button" class="btn btn-sm btn-ghost" data-copy="**62*+32 460 12 34 56*11#"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button></div>
+    </div>
+    <p class="muted" style="margin:0">Le <strong>20</strong> dans le code 1, c'est le nombre de secondes de sonnerie avant que l'assistant décroche. Vous voulez plus de temps pour répondre ? Remplacez-le par 25 ou 30.</p>
+
+    <details class="explain section-gap">
+      <summary>Que veulent dire tous ces symboles ?</summary>
+      <ul>
+        <li><code>**</code> = « activer »</li>
+        <li><code>61</code>, <code>67</code>, <code>62</code> = la situation (pas de réponse, déjà en ligne, éteint)</li>
+        <li><code>+32 460 12 34 56</code> = le numéro de votre assistant</li>
+        <li><code>*11</code> = seulement les appels vocaux (pas les SMS)</li>
+        <li><code>#</code> = fin du code</li>
+      </ul>
+    </details>
+  </section>
+
+  <div class="grid grid-2 section-gap" style="align-items:start">
+    <section class="card">
+      <h2>Vérifier que c'est actif</h2>
+      <p>Tapez <code>*#61#</code> puis le bouton vert. Le numéro de l'assistant doit s'afficher.</p>
+      <p class="muted" style="margin:0">Même chose avec <code>*#67#</code> et <code>*#62#</code> pour les codes 2 et 3.</p>
+    </section>
+    <section class="card">
+      <h2>Tout désactiver</h2>
+      <p>Tapez <code>##002#</code> puis le bouton vert : tous les renvois sont annulés d'un coup, votre téléphone redevient comme avant.</p>
+      <p class="muted" style="margin:0">Pour en annuler un seul : <code>##61#</code>, <code>##67#</code> ou <code>##62#</code>.</p>
+    </section>
+  </div>
+
+  <section class="card section-gap" id="probleme">
+    <h2>Ça affiche « Échec », « Setting Registration Failed » ?</h2>
+    <p class="muted">Essayez dans cet ordre, en vous arrêtant dès que ça marche :</p>
+    <ol class="steps">
+      <li><span class="n">1</span><div><strong>Coupez les appels Wi-Fi</strong><p>iPhone : Réglages › Téléphone › Appels Wi-Fi › désactiver. Android : Téléphone › ⋮ › Paramètres › Appels Wi-Fi. Coupez aussi le Wi-Fi le temps de taper le code, puis retapez-le.</p></div></li>
+      <li><span class="n">2</span><div><strong>Effacez les anciens renvois</strong> (messagerie vocale comprise)<p>Tapez <code>##002#</code> puis appel, attendez la confirmation, puis retapez le code principal.</p></div></li>
+      <li><span class="n">3</span><div><strong>Essayez la version sans « *11 »</strong><p><code>**61*+32 460 12 34 56**20#</code> <button type="button" class="btn btn-sm btn-ghost" data-copy="**61*+32 460 12 34 56**20#"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button></p></div></li>
+            <li><span class="n">4</span><div><strong>Essayez avec 00 au lieu de +</strong><p><code>**61*0032 460 12 34 56*11*20#</code> <button type="button" class="btn btn-sm btn-ghost" data-copy="**61*0032 460 12 34 56*11*20#"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button></p></div></li>
+            <li><span class="n">5</span><div><strong>Essayez avec le numéro en format belge</strong><p><code>**61*0 460 12 34 56*11*20#</code> <button type="button" class="btn btn-sm btn-ghost" data-copy="**61*0 460 12 34 56*11*20#"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="14" height="14" x="8" y="8" rx="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg><span class="copy-label">Copier</span></button></p></div></li>
+            <li><span class="n">6</span><div><strong>Passez par votre opérateur</strong><p>Dans l'app (MyProximus, My Orange, My Base…) cherchez « Renvoi d'appel » › « Si pas de réponse », ou appelez le service client et demandez : <em>« un renvoi sur non-réponse après 20 secondes vers le +32 460 12 34 56 »</em>. Sur Android, c'est aussi dans Téléphone › ⋮ › Paramètres › Comptes d'appel › Transfert d'appel › Si pas de réponse (tapez le numéro avec +32).</p></div></li>
+    </ol>
+    <p class="muted" style="margin:0">Toujours bloqué ? Écrivez-nous à <a href="mailto:contact@alowi.be">contact@alowi.be</a> avec le nom de votre opérateur et une capture de l'erreur : on le règle avec vous.</p>
+  </section>
+
+  <div class="grid grid-2 section-gap" style="align-items:start">
+    <section class="card">
+      <h2>Sur un téléphone fixe</h2>
+      <p>Le renvoi « si pas de réponse » se règle chez votre opérateur : dans votre espace client en ligne ou en appelant son service client.</p>
+      <p>Demandez un <strong>renvoi sur non-réponse</strong> vers le <strong>+32 460 12 34 56</strong>.</p>
+      <p class="muted">Si votre fixe est déjà renvoyé vers votre GSM, configurez simplement le code sur votre GSM.</p>
+    </section>
+    <section class="card">
+      <h2>Tester</h2>
+      <ol class="steps">
+        <li><span class="n">1</span><div><strong>Appelez votre numéro habituel</strong><p>Depuis un autre téléphone.</p></div></li>
+        <li><span class="n">2</span><div><strong>Ne décrochez pas</strong><p>Après la sonnerie, l'assistant doit répondre.</p></div></li>
+        <li><span class="n">3</span><div><strong>Vérifiez le résumé</strong><p>Vous le recevez par email, et l'appel apparaît dans votre tableau de bord.</p></div></li>
+      </ol>
+      <p class="muted" style="margin:0">Si votre messagerie vocale répond à la place : elle a pris le relais avant l'assistant. Faites l'étape 2 ci-dessus (<code>##002#</code>), puis retapez le code.</p>
+    </section>
+  </div>
+  <p class="muted section-gap">Le renvoi vers un numéro belge est en général inclus dans les abonnements illimités. En cas de doute, vérifiez auprès de votre opérateur.</p>
+<script>
+document.querySelectorAll('.countdown[data-remaining]').forEach(function (el) {
+  var end = Date.now() + (+el.getAttribute('data-remaining')) * 1000;
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  var tick = function () {
+    var r = Math.max(0, Math.round((end - Date.now()) / 1000));
+    el.querySelector('[data-u="h"]').textContent = pad(Math.floor(r / 3600));
+    el.querySelector('[data-u="m"]').textContent = pad(Math.floor(r % 3600 / 60));
+    el.querySelector('[data-u="s"]').textContent = pad(r % 60);
+    if (r === 0) { clearInterval(timer); setTimeout(function () { location.reload(); }, 1500); }
+  };
+  var timer = setInterval(tick, 1000);
+});
+</script>
+  </div>
+</main>
+<script>
+(function () {
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('app-nav');
+  if (t && n) t.addEventListener('click', function () {
+    var open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    t.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  document.querySelectorAll('form[data-loading]').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      var b = f.querySelector('button[type="submit"]');
+      if (b) { b.disabled = true; b.classList.add('is-loading'); }
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      navigator.clipboard && navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+        var l = b.querySelector('.copy-label'); if (!l) return;
+        var old = l.textContent; l.textContent = 'Copié'; setTimeout(function () { l.textContent = old; }, 1500);
+      });
+    });
+  });
+})();
+</script>
+
+
+<script>document.addEventListener("submit",e=>{e.preventDefault();alert("Aperçu statique : rien n'est enregistré ici.");},true);</script></body></html>
